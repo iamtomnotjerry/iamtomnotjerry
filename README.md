@@ -52,11 +52,8 @@
     <a href="https://plc-ems.vercel.app/">EMS</a> ·
     <a href="https://plc-tgv.vercel.app/">TGV</a> ·
     <a href="https://study-mate-webapp.vercel.app">StudyMate</a> ·
-    <a href="https://f17city-menu-ui.vercel.app/">F17 Menu</a> ·
-    <a href="https://f17-cashshop-ui.vercel.app/">Store</a> ·
-    <a href="https://f17city-clan-ui.vercel.app/">Clan</a> ·
-    <a href="https://f17city-inventory-ui.vercel.app/">Inventory</a> ·
-    <a href="https://github.com/iamtomnotjerry/AXIE-GAME-JAM-2023">Axie Game Jam (Unity/C#)</a>
+    <a href="https://f17city-menu-ui.vercel.app/">F17CITY UI</a> ·
+    <a href="https://github.com/iamtomnotjerry/AXIE-GAME-JAM-2023">Axie Game Jam</a>
   </sub>
 </p>
 
@@ -70,10 +67,8 @@
   </picture>
 </div>
 
-<br />
-
 <p align="center">
   <a href="https://www.linkedin.com/in/iamtomnotjerry/"><img src="https://img.shields.io/badge/LinkedIn-iamtomnotjerry-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:baonguyen20102004@gmail.com"><img src="https://img.shields.io/badge/Email-baonguyen20102004@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:baonguyen20102004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://plc-showroom.vercel.app/design-system"><img src="https://img.shields.io/badge/Showcase-Design_System-059669?style=flat-square&logo=vercel&logoColor=white" alt="Design System Showcase" /></a>
 </p>

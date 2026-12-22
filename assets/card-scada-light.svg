@@ -9,11 +9,11 @@
   <text x="356" y="29" text-anchor="middle" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">LIVE SHOWROOM ↗</text>
 
   <!-- Title -->
-  <text x="22" y="56" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Industrial Design System & Web SCADA</text>
+  <text x="22" y="56" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Industrial Design System &amp; Web SCADA</text>
 
   <!-- 2-line description -->
-  <text x="22" y="80" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">Shared Monorepo & SCADA/HMI Design System across 3 live</text>
-  <text x="22" y="99" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">industrial apps (ManagerFARM, ISO 50001 EMS & TGV).</text>
+  <text x="22" y="80" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">Shared Monorepo &amp; SCADA/HMI Design System across 3 live</text>
+  <text x="22" y="99" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">industrial apps (ManagerFARM, ISO 50001 EMS &amp; TGV).</text>
 
   <!-- Tech pills -->
   <rect x="22" y="122" width="48" height="22" rx="5" fill="#f1f5f9" stroke="#d8dee4" />

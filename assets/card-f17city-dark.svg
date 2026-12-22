@@ -9,10 +9,10 @@
   <text x="360" y="29" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">LIVE UI DEMO ↗</text>
 
   <!-- Title -->
-  <text x="22" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">F17CITY Game UI & Lua Client–Server</text>
+  <text x="22" y="56" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">F17CITY Game UI &amp; Lua Client–Server</text>
 
   <!-- 2-line description -->
-  <text x="22" y="80" fill="#9ca8b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">Event-driven Lua & Web UI modules: dual-currency store</text>
+  <text x="22" y="80" fill="#9ca8b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">Event-driven Lua &amp; Web UI modules: dual-currency store</text>
   <text x="22" y="99" fill="#9ca8b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8">with auditing, RBAC, clan analytics, and live inventory.</text>
 
   <!-- Tech pills -->
