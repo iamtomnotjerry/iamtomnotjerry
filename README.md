@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=2" />
-    <img alt="Nguyễn Đình Bảo — Software Engineer" src="./assets/hero-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/hero-light.svg" />
+    <img alt="Nguyễn Đình Bảo — Software Engineer" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/hero-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -13,16 +13,16 @@
 <p align="center">
   <a href="https://plc-showroom.vercel.app/design-system">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-scada-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-scada-light.svg?v=2" />
-      <img alt="Industrial Design System & Web SCADA" src="./assets/card-scada-dark.svg?v=2" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-scada-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-scada-light.svg" />
+      <img alt="Industrial Design System & Web SCADA" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-scada-dark.svg" width="49%" />
     </picture>
   </a>
   <a href="https://github.com/iamtomnotjerry/plcvietnam">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-plcvietnam-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-plcvietnam-light.svg?v=2" />
-      <img alt="PLC Vietnam Web Platform" src="./assets/card-plcvietnam-dark.svg?v=2" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-plcvietnam-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-plcvietnam-light.svg" />
+      <img alt="PLC Vietnam Web Platform" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-plcvietnam-dark.svg" width="49%" />
     </picture>
   </a>
 </p>
@@ -30,16 +30,16 @@
 <p align="center">
   <a href="https://f17city-menu-ui.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-f17city-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-f17city-light.svg?v=2" />
-      <img alt="F17CITY Game UI & Lua Client-Server" src="./assets/card-f17city-dark.svg?v=2" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-f17city-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-f17city-light.svg" />
+      <img alt="F17CITY Game UI & Lua Client-Server" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-f17city-dark.svg" width="49%" />
     </picture>
   </a>
   <a href="https://github.com/iamtomnotjerry/study-mate-webapp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-studymate-dark.svg?v=2" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-studymate-light.svg?v=2" />
-      <img alt="StudyMate Academic Ecosystem" src="./assets/card-studymate-dark.svg?v=2" width="49%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-studymate-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-studymate-light.svg" />
+      <img alt="StudyMate Academic Ecosystem" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/card-studymate-dark.svg" width="49%" />
     </picture>
   </a>
 </p>
@@ -61,9 +61,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=2" />
-    <img alt="Core Technical Stack" src="./assets/stack-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/stack-light.svg" />
+    <img alt="Core Technical Stack" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/4494f2f/assets/stack-dark.svg" width="100%" />
   </picture>
 </div>
 
