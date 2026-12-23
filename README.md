@@ -11,4 +11,4 @@ Software engineer in Ho Chi Minh City working across **Full-Stack Web** (TypeScr
 
 **Stack:** TypeScript, JavaScript, SQL (PostgreSQL / Supabase), React, Next.js, Node.js, Tailwind CSS, Playwright, Vitest, GitHub Actions, Lua, C# (Unity), Siemens TIA Portal / WinCC / IOT2050.
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/iamtomnotjerry/) · [baonguyen20102004@gmail.com](mailto:baonguyen20102004@gmail.com) · IELTS 6.0 · Japanese NAT-TEST 5Q
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/iamtomnotjerry/) · [baonguyen20102004@gmail.com](mailto:baonguyen20102004@gmail.com)
