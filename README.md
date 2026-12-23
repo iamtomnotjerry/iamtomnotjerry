@@ -1,73 +1,14 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/hero-light.svg" />
-    <img alt="Nguyễn Đình Bảo — Software Engineer" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/hero-dark.svg" width="100%" />
-  </picture>
-</div>
+### Hi, I'm Bảo
 
-<br />
+Software engineer in Ho Chi Minh City working across **Full-Stack Web** (TypeScript, React, Next.js, Node.js, PostgreSQL) and **Industrial IT/OT** (Web SCADA/HMI, Siemens S7-1200, SIMATIC IOT2050). BSc (Hons) Computer Science graduate (First Class Honours, 73.5/100).
 
-### Selected Engineering Work
+**Selected Work**
 
-<p align="center">
-  <a href="https://plc-showroom.vercel.app/design-system">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-scada-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-scada-light.svg" />
-      <img alt="Industrial Design System & Web SCADA" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-scada-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/iamtomnotjerry/study-mate-webapp">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-studymate-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-studymate-light.svg" />
-      <img alt="StudyMate Academic Ecosystem" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-studymate-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
+- **PLC Việt Nam — Industrial Web SCADA & Design System** — Shared Monorepo, design system, and real-time monitoring dashboards for farm/silo operations and ISO 50001 multi-utility tracking. ([Design System](https://plc-showroom.vercel.app/design-system) · [ManagerFARM](https://plc-managerfarm.vercel.app/) · [EMS](https://plc-ems.vercel.app/) · [TGV](https://plc-tgv.vercel.app/))
+- **F17CITY — Multiplayer Game UI & Lua Client–Server** — Relational database design, Lua client–server sync, and web UI modules (dual-currency storefront, RBAC, clan analytics, inventory) serving 250+ concurrent players. ([Menu](https://f17city-menu-ui.vercel.app/) · [Store](https://f17-cashshop-ui.vercel.app/) · [Clan](https://f17city-clan-ui.vercel.app/) · [Inventory](https://f17city-inventory-ui.vercel.app/))
+- **StudyMate** — Bilingual (EN/VN) academic platform built with Next.js 14, Supabase SSR, Google Gemini AI, and LiveKit study rooms. ([Source](https://github.com/iamtomnotjerry/study-mate-webapp) · [Demo](https://study-mate-webapp.vercel.app/demo))
+- **Axie Game Jam 2023** — Team 2D action game prototype in Unity (C#): weapon scaling, projectiles, enemy/boss combat stats, and collision VFX. ([Source](https://github.com/iamtomnotjerry/AXIE-GAME-JAM-2023))
 
-<p align="center">
-  <a href="https://f17city-menu-ui.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-f17city-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-f17city-light.svg" />
-      <img alt="F17CITY Game UI & Lua Client-Server" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-f17city-dark.svg" width="49%" />
-    </picture>
-  </a>
-  <a href="https://github.com/iamtomnotjerry/AXIE-GAME-JAM-2023">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-axie-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-axie-light.svg" />
-      <img alt="Axie Game Jam 2023 (Unity 2D)" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/card-axie-dark.svg" width="49%" />
-    </picture>
-  </a>
-</p>
+**Stack:** TypeScript, JavaScript, SQL (PostgreSQL / Supabase), React, Next.js, Node.js, Tailwind CSS, Playwright, Vitest, GitHub Actions, Lua, C# (Unity), Siemens TIA Portal / WinCC / IOT2050.
 
-<p align="center">
-  <sub>
-    <strong>Live Demos:</strong>&nbsp;
-    <a href="https://plc-showroom.vercel.app/design-system">Design System</a> ·
-    <a href="https://plc-managerfarm.vercel.app/">ManagerFARM</a> ·
-    <a href="https://plc-ems.vercel.app/">EMS</a> ·
-    <a href="https://plc-tgv.vercel.app/">TGV</a> ·
-    <a href="https://study-mate-webapp.vercel.app/demo">StudyMate Demo</a> ·
-    <a href="https://f17city-menu-ui.vercel.app/">F17CITY UI</a>
-  </sub>
-</p>
-
-### Core Technical Stack
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/stack-light.svg" />
-    <img alt="Core Technical Stack" src="https://raw.githubusercontent.com/iamtomnotjerry/iamtomnotjerry/cd8478f/assets/stack-dark.svg" width="100%" />
-  </picture>
-</div>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/iamtomnotjerry/"><img src="https://img.shields.io/badge/LinkedIn-iamtomnotjerry-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:baonguyen20102004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://plc-showroom.vercel.app/design-system"><img src="https://img.shields.io/badge/Showcase-Design_System-059669?style=flat-square&logo=vercel&logoColor=white" alt="Design System Showcase" /></a>
-</p>
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/iamtomnotjerry/) · [baonguyen20102004@gmail.com](mailto:baonguyen20102004@gmail.com) · IELTS 6.0 · Japanese NAT-TEST 5Q
