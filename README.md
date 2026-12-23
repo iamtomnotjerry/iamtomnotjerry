@@ -9,6 +9,6 @@ Software engineer in Ho Chi Minh City working across **Full-Stack Web** (TypeScr
 - **StudyMate** — Bilingual (EN/VN) academic platform built with Next.js 14, Supabase SSR, Google Gemini AI, and LiveKit study rooms. ([Source](https://github.com/iamtomnotjerry/study-mate-webapp) · [Demo](https://study-mate-webapp.vercel.app/demo))
 - **Axie Game Jam 2023** — Team 2D action game prototype in Unity (C#): weapon scaling, projectiles, enemy/boss combat stats, and collision VFX. ([Source](https://github.com/iamtomnotjerry/AXIE-GAME-JAM-2023))
 
-**Stack:** TypeScript, JavaScript, SQL (PostgreSQL / Supabase), React, Next.js, Node.js, Tailwind CSS, Playwright, Vitest, GitHub Actions, Lua, C# (Unity), Siemens TIA Portal / WinCC / IOT2050.
+**Stack:** TypeScript, JavaScript, SQL (PostgreSQL / Supabase), React, Next.js, Node.js, Tailwind CSS, Playwright, GitHub Actions, Lua, C# (Unity), Siemens TIA Portal / WinCC / IOT2050.
 
 **Elsewhere:** [LinkedIn](https://www.linkedin.com/in/iamtomnotjerry/) · [baonguyen20102004@gmail.com](mailto:baonguyen20102004@gmail.com)
